@@ -1,3 +1,31 @@
+# Whitelist: ignore everything, then re-allow code, config and docs.
 *
+!*/
+!/.gitignore
+!*.md
+!/requirements.txt
 !*.ipynb
-!.gitignore
+!*.R
+!*.Rproj
+!/config/**
+
+# Never tracked
+.venv/
+.vscode/
+.ipynb_checkpoints/
+__pycache__/
+.Rproj.user/
+.RData
+.Rhistory
+.DS_Store
+/.reorg_backup/
+/Claude outputs/
+
+# ---- DATA AND FIGURES: kept local, not in git ----------------------------------------------
+# To version ONLY the small trial-summary CSVs later: comment out the "/data/" line and
+# uncomment the three lines under it, then run:  git add data/trial_summary
+/data/
+# /data/*
+# !/data/trial_summary/
+# !/data/trial_summary/*.csv
+/figures/

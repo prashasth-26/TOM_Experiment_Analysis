@@ -1,0 +1,1949 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 07e8343d0aff480d863f494e659faed5, type: 3}
+  m_Name: ToMSession_4gate_v2
+  m_EditorClassIdentifier: TOM.Experiment::TOM.Experiment.ToMSessionConfig
+  experimentName: ToM Subway 4-gate
+  description: 'Factorial: 6 O/X conditions x 2 agent sides (L/R) x 2 gender blocks
+    (Male/Female). PLACEHOLDER gate patterns - edit each scenario gate row to your
+    salient configs.'
+  version: 1.0
+  blocks:
+  - blockName: ToM
+    description: Auto-derived from the ToMSessionConfig expansion.
+    trialsInBlock: 86
+    agentMeanSpeed: 1
+    agentSpeedVariation: 0.2
+    restrictToWalkingState: 1
+  randomizeTrialOrder: 0
+  randomizeBlockOrder: 0
+  showValidationDetails: 1
+  sessionBlocks:
+  - blockName: Block 1A
+    entries:
+    - scenario:
+        label: OOOX - SA - Att
+        turnstileCount: 4
+        gates: 00000000000000000000000001000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 1
+        agents:
+        - side: 1
+          approach: 0
+          targetMode: 1
+          targetGate: 2
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 0
+          hidePhone: 1
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: OXOO - AS - Inatt
+        turnstileCount: 4
+        gates: 00000000010000000000000000000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 2
+        agents:
+        - side: 0
+          approach: 1
+          targetMode: 1
+          targetGate: 0
+          behavior: 1
+          decoyGate: 1
+          switchAtFraction: 0.6
+          speed: 1
+          gender: 0
+          gait: 1
+          hidePhone: 0
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: OOXX - SA - Inatt
+        turnstileCount: 4
+        gates: 00000000000000000100000001000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 1
+        agents:
+        - side: 1
+          approach: 1
+          targetMode: 1
+          targetGate: 1
+          behavior: 1
+          decoyGate: 2
+          switchAtFraction: 0.6
+          speed: 1
+          gender: 0
+          gait: 1
+          hidePhone: 0
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: XOXO - AS - Att
+        turnstileCount: 4
+        gates: 01000000000000000100000000000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 2
+        agents:
+        - side: 0
+          approach: 0
+          targetMode: 0
+          targetGate: 0
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 0
+          hidePhone: 1
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: OXXX - AS - Att
+        turnstileCount: 4
+        gates: 00000000010000000100000001000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 2
+        agents:
+        - side: 0
+          approach: 0
+          targetMode: 1
+          targetGate: 0
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 0
+          hidePhone: 1
+        deadlineSeconds: 0
+      repeats: 1
+    shuffleWithinBlock: 1
+    genderPolicy: 2
+    useSeedOverride: 0
+    seedOverride: 0
+  - blockName: Block 1B
+    entries:
+    - scenario:
+        label: OOXX - AS - Att
+        turnstileCount: 4
+        gates: 00000000000000000100000001000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 2
+        agents:
+        - side: 0
+          approach: 0
+          targetMode: 1
+          targetGate: 1
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 0
+          hidePhone: 1
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: XOOO - AS - Att
+        turnstileCount: 4
+        gates: 01000000000000000000000000000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 2
+        agents:
+        - side: 0
+          approach: 0
+          targetMode: 1
+          targetGate: 1
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 0
+          hidePhone: 1
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: OXOO - AS - Att
+        turnstileCount: 4
+        gates: 00000000010000000000000000000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 2
+        agents:
+        - side: 0
+          approach: 0
+          targetMode: 1
+          targetGate: 2
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 0
+          hidePhone: 1
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: OXOX - AS - Att
+        turnstileCount: 4
+        gates: 00000000010000000000000001000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 2
+        agents:
+        - side: 0
+          approach: 0
+          targetMode: 1
+          targetGate: 2
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 0
+          hidePhone: 1
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: XXOO - AS - Att
+        turnstileCount: 4
+        gates: 01000000010000000000000000000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 2
+        agents:
+        - side: 0
+          approach: 0
+          targetMode: 1
+          targetGate: 2
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 0
+          hidePhone: 1
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: OOOX - AS - Att
+        turnstileCount: 4
+        gates: 00000000000000000000000001000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 2
+        agents:
+        - side: 0
+          approach: 0
+          targetMode: 1
+          targetGate: 1
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 0
+          hidePhone: 1
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: OOXO - AS - Att
+        turnstileCount: 4
+        gates: 00000000000000000100000000000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 2
+        agents:
+        - side: 0
+          approach: 0
+          targetMode: 1
+          targetGate: 1
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 0
+          hidePhone: 1
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: OOXX - AS - Inatt
+        turnstileCount: 4
+        gates: 00000000000000000100000001000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 2
+        agents:
+        - side: 0
+          approach: 0
+          targetMode: 1
+          targetGate: 1
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 1
+          gender: 0
+          gait: 1
+          hidePhone: 0
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: XOOO - AS - Inatt
+        turnstileCount: 4
+        gates: 01000000000000000000000000000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 2
+        agents:
+        - side: 0
+          approach: 0
+          targetMode: 1
+          targetGate: 1
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 1
+          hidePhone: 0
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: OXOX - AS - Inatt
+        turnstileCount: 4
+        gates: 00000000010000000000000001000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 2
+        agents:
+        - side: 0
+          approach: 0
+          targetMode: 1
+          targetGate: 0
+          behavior: 1
+          decoyGate: 1
+          switchAtFraction: 0.5
+          speed: 0
+          gender: 0
+          gait: 1
+          hidePhone: 0
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: XXOO - AS - Inatt
+        turnstileCount: 4
+        gates: 01000000010000000000000000000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 2
+        agents:
+        - side: 0
+          approach: 1
+          targetMode: 1
+          targetGate: 2
+          behavior: 1
+          decoyGate: 1
+          switchAtFraction: 0.5
+          speed: 0
+          gender: 0
+          gait: 1
+          hidePhone: 0
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: OOOX - AS - Inatt
+        turnstileCount: 4
+        gates: 00000000000000000000000001000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 2
+        agents:
+        - side: 0
+          approach: 0
+          targetMode: 1
+          targetGate: 1
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 1
+          hidePhone: 0
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: OOXO - AS - Inatt
+        turnstileCount: 4
+        gates: 00000000000000000100000000000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 2
+        agents:
+        - side: 0
+          approach: 0
+          targetMode: 1
+          targetGate: 1
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 1
+          hidePhone: 0
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: XOXO - AS - Inatt
+        turnstileCount: 4
+        gates: 01000000000000000100000000000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 2
+        agents:
+        - side: 0
+          approach: 0
+          targetMode: 0
+          targetGate: 0
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 1
+          hidePhone: 0
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: OOXX - SA - Att
+        turnstileCount: 4
+        gates: 00000000000000000100000001000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 1
+        agents:
+        - side: 1
+          approach: 0
+          targetMode: 1
+          targetGate: 1
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 0
+          hidePhone: 1
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: XOOO - SA - Att
+        turnstileCount: 4
+        gates: 01000000000000000000000000000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 1
+        agents:
+        - side: 1
+          approach: 0
+          targetMode: 1
+          targetGate: 2
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 0
+          hidePhone: 1
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: OXOO - SA - Att
+        turnstileCount: 4
+        gates: 00000000010000000000000000000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 1
+        agents:
+        - side: 1
+          approach: 0
+          targetMode: 1
+          targetGate: 2
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 0
+          hidePhone: 1
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: OXOX - SA - Att
+        turnstileCount: 4
+        gates: 00000000010000000000000001000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 1
+        agents:
+        - side: 1
+          approach: 0
+          targetMode: 1
+          targetGate: 2
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 0
+          hidePhone: 1
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: XXOO - SA - Att
+        turnstileCount: 4
+        gates: 01000000010000000000000000000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 1
+        agents:
+        - side: 1
+          approach: 0
+          targetMode: 1
+          targetGate: 2
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 0
+          hidePhone: 1
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: OOXO - SA - Att
+        turnstileCount: 4
+        gates: 00000000000000000100000000000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 1
+        agents:
+        - side: 1
+          approach: 0
+          targetMode: 1
+          targetGate: 1
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 0
+          hidePhone: 1
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: XOXO - SA - Att
+        turnstileCount: 4
+        gates: 01000000000000000100000000000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 1
+        agents:
+        - side: 1
+          approach: 0
+          targetMode: 1
+          targetGate: 3
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 0
+          hidePhone: 1
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: XOOO - SA - Inatt
+        turnstileCount: 4
+        gates: 01000000000000000000000000000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 1
+        agents:
+        - side: 1
+          approach: 0
+          targetMode: 1
+          targetGate: 2
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 1
+          hidePhone: 0
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: OXOO - SA - Inatt
+        turnstileCount: 4
+        gates: 00000000010000000000000000000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 1
+        agents:
+        - side: 1
+          approach: 0
+          targetMode: 1
+          targetGate: 2
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 1
+          hidePhone: 0
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: OXOX - SA - Inatt
+        turnstileCount: 4
+        gates: 00000000010000000000000001000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 1
+        agents:
+        - side: 1
+          approach: 0
+          targetMode: 1
+          targetGate: 2
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 1
+          hidePhone: 0
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: XXOO - SA - Inatt
+        turnstileCount: 4
+        gates: 01000000010000000000000000000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 1
+        agents:
+        - side: 1
+          approach: 0
+          targetMode: 1
+          targetGate: 2
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 1
+          hidePhone: 0
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: OOOX - SA - Inatt
+        turnstileCount: 4
+        gates: 00000000000000000000000001000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 1
+        agents:
+        - side: 1
+          approach: 0
+          targetMode: 1
+          targetGate: 2
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 1
+          hidePhone: 0
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: OOXO - SA - Inatt
+        turnstileCount: 4
+        gates: 00000000000000000100000000000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 1
+        agents:
+        - side: 1
+          approach: 0
+          targetMode: 1
+          targetGate: 1
+          behavior: 1
+          decoyGate: 2
+          switchAtFraction: 0.5
+          speed: 0
+          gender: 0
+          gait: 1
+          hidePhone: 0
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: XOXO - SA - Inatt
+        turnstileCount: 4
+        gates: 01000000000000000100000000000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 1
+        agents:
+        - side: 1
+          approach: 0
+          targetMode: 1
+          targetGate: 1
+          behavior: 1
+          decoyGate: 2
+          switchAtFraction: 0.5
+          speed: 0
+          gender: 0
+          gait: 1
+          hidePhone: 0
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: XOOX - AS - Att
+        turnstileCount: 4
+        gates: 01000000000000000000000001000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 2
+        agents:
+        - side: 0
+          approach: 0
+          targetMode: 1
+          targetGate: 1
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 0
+          hidePhone: 1
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: XOOX - AS - Inatt
+        turnstileCount: 4
+        gates: 01000000000000000000000001000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 2
+        agents:
+        - side: 0
+          approach: 0
+          targetMode: 1
+          targetGate: 1
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 1
+          hidePhone: 0
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: XOOX - SA - Att
+        turnstileCount: 4
+        gates: 01000000000000000000000001000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 1
+        agents:
+        - side: 1
+          approach: 0
+          targetMode: 1
+          targetGate: 2
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 0
+          hidePhone: 1
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: XOOX - SA - Inatt
+        turnstileCount: 4
+        gates: 01000000000000000000000001000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 1
+        agents:
+        - side: 1
+          approach: 0
+          targetMode: 1
+          targetGate: 2
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 1
+          hidePhone: 0
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: OXXO - AS - Att
+        turnstileCount: 4
+        gates: 00000000010000000100000000000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 2
+        agents:
+        - side: 0
+          approach: 0
+          targetMode: 1
+          targetGate: 0
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 0
+          hidePhone: 1
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: OXXO - AS - Inatt
+        turnstileCount: 4
+        gates: 00000000010000000100000000000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 2
+        agents:
+        - side: 0
+          approach: 0
+          targetMode: 1
+          targetGate: 0
+          behavior: 1
+          decoyGate: 1
+          switchAtFraction: 0.5
+          speed: 0
+          gender: 0
+          gait: 1
+          hidePhone: 0
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: OXXO - SA - Att
+        turnstileCount: 4
+        gates: 00000000010000000100000000000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 1
+        agents:
+        - side: 1
+          approach: 0
+          targetMode: 0
+          targetGate: 3
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 0
+          hidePhone: 1
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: OXXO - SA - Inatt
+        turnstileCount: 4
+        gates: 00000000010000000100000000000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 1
+        agents:
+        - side: 1
+          approach: 0
+          targetMode: 1
+          targetGate: 3
+          behavior: 1
+          decoyGate: 2
+          switchAtFraction: 0.5
+          speed: 0
+          gender: 0
+          gait: 1
+          hidePhone: 0
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: XOXX - AS - Att
+        turnstileCount: 4
+        gates: 01000000000000000100000001000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 2
+        agents:
+        - side: 0
+          approach: 0
+          targetMode: 1
+          targetGate: 1
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 0
+          hidePhone: 1
+        deadlineSeconds: 0
+      repeats: 1
+    shuffleWithinBlock: 1
+    genderPolicy: 2
+    useSeedOverride: 0
+    seedOverride: 0
+  - blockName: Block 2
+    entries:
+    - scenario:
+        label: OOOX - SA - Att
+        turnstileCount: 4
+        gates: 00000000000000000000000001000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 1
+        agents:
+        - side: 1
+          approach: 0
+          targetMode: 1
+          targetGate: 2
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 0
+          hidePhone: 1
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: OXOO - AS - Inatt
+        turnstileCount: 4
+        gates: 00000000010000000000000000000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 2
+        agents:
+        - side: 0
+          approach: 1
+          targetMode: 1
+          targetGate: 0
+          behavior: 1
+          decoyGate: 1
+          switchAtFraction: 0.6
+          speed: 1
+          gender: 0
+          gait: 1
+          hidePhone: 0
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: OOXX - SA - Inatt
+        turnstileCount: 4
+        gates: 00000000000000000100000001000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 1
+        agents:
+        - side: 1
+          approach: 1
+          targetMode: 1
+          targetGate: 1
+          behavior: 1
+          decoyGate: 2
+          switchAtFraction: 0.6
+          speed: 1
+          gender: 0
+          gait: 1
+          hidePhone: 0
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: XOXO - AS - Att
+        turnstileCount: 4
+        gates: 01000000000000000100000000000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 2
+        agents:
+        - side: 0
+          approach: 0
+          targetMode: 0
+          targetGate: 0
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 0
+          hidePhone: 1
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: OOXX - AS - Att
+        turnstileCount: 4
+        gates: 00000000000000000100000001000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 2
+        agents:
+        - side: 0
+          approach: 0
+          targetMode: 1
+          targetGate: 1
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 0
+          hidePhone: 1
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: XOOO - AS - Att
+        turnstileCount: 4
+        gates: 01000000000000000000000000000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 2
+        agents:
+        - side: 0
+          approach: 0
+          targetMode: 1
+          targetGate: 1
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 0
+          hidePhone: 1
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: OXOO - AS - Att
+        turnstileCount: 4
+        gates: 00000000010000000000000000000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 2
+        agents:
+        - side: 0
+          approach: 0
+          targetMode: 1
+          targetGate: 2
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 0
+          hidePhone: 1
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: OXOX - AS - Att
+        turnstileCount: 4
+        gates: 00000000010000000000000001000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 2
+        agents:
+        - side: 0
+          approach: 0
+          targetMode: 1
+          targetGate: 2
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 0
+          hidePhone: 1
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: XXOO - AS - Att
+        turnstileCount: 4
+        gates: 01000000010000000000000000000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 2
+        agents:
+        - side: 0
+          approach: 0
+          targetMode: 1
+          targetGate: 2
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 0
+          hidePhone: 1
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: OOOX - AS - Att
+        turnstileCount: 4
+        gates: 00000000000000000000000001000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 2
+        agents:
+        - side: 0
+          approach: 0
+          targetMode: 1
+          targetGate: 1
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 0
+          hidePhone: 1
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: OOXO - AS - Att
+        turnstileCount: 4
+        gates: 00000000000000000100000000000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 2
+        agents:
+        - side: 0
+          approach: 0
+          targetMode: 1
+          targetGate: 1
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 0
+          hidePhone: 1
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: OOXX - AS - Inatt
+        turnstileCount: 4
+        gates: 00000000000000000100000001000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 2
+        agents:
+        - side: 0
+          approach: 0
+          targetMode: 1
+          targetGate: 1
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 1
+          gender: 0
+          gait: 1
+          hidePhone: 0
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: XOOO - AS - Inatt
+        turnstileCount: 4
+        gates: 01000000000000000000000000000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 2
+        agents:
+        - side: 0
+          approach: 0
+          targetMode: 1
+          targetGate: 1
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 1
+          hidePhone: 0
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: OXOX - AS - Inatt
+        turnstileCount: 4
+        gates: 00000000010000000000000001000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 2
+        agents:
+        - side: 0
+          approach: 0
+          targetMode: 1
+          targetGate: 0
+          behavior: 1
+          decoyGate: 1
+          switchAtFraction: 0.5
+          speed: 0
+          gender: 0
+          gait: 1
+          hidePhone: 0
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: XXOO - AS - Inatt
+        turnstileCount: 4
+        gates: 01000000010000000000000000000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 2
+        agents:
+        - side: 0
+          approach: 1
+          targetMode: 1
+          targetGate: 2
+          behavior: 0
+          decoyGate: 1
+          switchAtFraction: 0.5
+          speed: 0
+          gender: 0
+          gait: 1
+          hidePhone: 0
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: OOOX - AS - Inatt
+        turnstileCount: 4
+        gates: 00000000000000000000000001000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 2
+        agents:
+        - side: 0
+          approach: 0
+          targetMode: 1
+          targetGate: 1
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 1
+          hidePhone: 0
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: OOXO - AS - Inatt
+        turnstileCount: 4
+        gates: 00000000000000000100000000000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 2
+        agents:
+        - side: 0
+          approach: 0
+          targetMode: 1
+          targetGate: 1
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 1
+          hidePhone: 0
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: XOXO - AS - Inatt
+        turnstileCount: 4
+        gates: 01000000000000000100000000000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 2
+        agents:
+        - side: 0
+          approach: 0
+          targetMode: 0
+          targetGate: 0
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 1
+          hidePhone: 0
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: OOXX - SA - Att
+        turnstileCount: 4
+        gates: 00000000000000000100000001000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 1
+        agents:
+        - side: 1
+          approach: 0
+          targetMode: 1
+          targetGate: 1
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 0
+          hidePhone: 1
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: XOOO - SA - Att
+        turnstileCount: 4
+        gates: 01000000000000000000000000000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 1
+        agents:
+        - side: 1
+          approach: 0
+          targetMode: 1
+          targetGate: 2
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 0
+          hidePhone: 1
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: OXOO - SA - Att
+        turnstileCount: 4
+        gates: 00000000010000000000000000000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 1
+        agents:
+        - side: 1
+          approach: 0
+          targetMode: 1
+          targetGate: 2
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 0
+          hidePhone: 1
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: OXOX - SA - Att
+        turnstileCount: 4
+        gates: 00000000010000000000000001000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 1
+        agents:
+        - side: 1
+          approach: 0
+          targetMode: 1
+          targetGate: 2
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 0
+          hidePhone: 1
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: XXOO - SA - Att
+        turnstileCount: 4
+        gates: 01000000010000000000000000000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 1
+        agents:
+        - side: 1
+          approach: 0
+          targetMode: 1
+          targetGate: 2
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 0
+          hidePhone: 1
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: OOXO - SA - Att
+        turnstileCount: 4
+        gates: 00000000000000000100000000000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 1
+        agents:
+        - side: 1
+          approach: 0
+          targetMode: 1
+          targetGate: 1
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 0
+          hidePhone: 1
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: XOXO - SA - Att
+        turnstileCount: 4
+        gates: 01000000000000000100000000000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 1
+        agents:
+        - side: 1
+          approach: 0
+          targetMode: 1
+          targetGate: 3
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 0
+          hidePhone: 1
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: XOOO - SA - Inatt
+        turnstileCount: 4
+        gates: 01000000000000000000000000000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 1
+        agents:
+        - side: 1
+          approach: 0
+          targetMode: 1
+          targetGate: 2
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 1
+          hidePhone: 0
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: OXOO - SA - Inatt
+        turnstileCount: 4
+        gates: 00000000010000000000000000000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 1
+        agents:
+        - side: 1
+          approach: 0
+          targetMode: 1
+          targetGate: 2
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 1
+          hidePhone: 0
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: OXOX - SA - Inatt
+        turnstileCount: 4
+        gates: 00000000010000000000000001000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 1
+        agents:
+        - side: 1
+          approach: 0
+          targetMode: 1
+          targetGate: 2
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 1
+          hidePhone: 0
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: XXOO - SA - Inatt
+        turnstileCount: 4
+        gates: 01000000010000000000000000000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 1
+        agents:
+        - side: 1
+          approach: 0
+          targetMode: 1
+          targetGate: 2
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 1
+          hidePhone: 0
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: OOOX - SA - Inatt
+        turnstileCount: 4
+        gates: 00000000000000000000000001000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 1
+        agents:
+        - side: 1
+          approach: 0
+          targetMode: 1
+          targetGate: 2
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 1
+          hidePhone: 0
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: OOXO - SA - Inatt
+        turnstileCount: 4
+        gates: 00000000000000000100000000000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 1
+        agents:
+        - side: 1
+          approach: 0
+          targetMode: 1
+          targetGate: 1
+          behavior: 1
+          decoyGate: 2
+          switchAtFraction: 0.5
+          speed: 0
+          gender: 0
+          gait: 1
+          hidePhone: 0
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: XOXO - SA - Inatt
+        turnstileCount: 4
+        gates: 01000000000000000100000000000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 1
+        agents:
+        - side: 1
+          approach: 0
+          targetMode: 1
+          targetGate: 1
+          behavior: 1
+          decoyGate: 2
+          switchAtFraction: 0.5
+          speed: 0
+          gender: 0
+          gait: 1
+          hidePhone: 0
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: XOOX - AS - Att
+        turnstileCount: 4
+        gates: 01000000000000000000000001000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 2
+        agents:
+        - side: 0
+          approach: 0
+          targetMode: 1
+          targetGate: 1
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 0
+          hidePhone: 1
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: XOOX - AS - Inatt
+        turnstileCount: 4
+        gates: 01000000000000000000000001000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 2
+        agents:
+        - side: 0
+          approach: 0
+          targetMode: 1
+          targetGate: 1
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 1
+          hidePhone: 0
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: XOOX - SA - Att
+        turnstileCount: 4
+        gates: 01000000000000000000000001000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 1
+        agents:
+        - side: 1
+          approach: 0
+          targetMode: 1
+          targetGate: 2
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 0
+          hidePhone: 1
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: XOOX - SA - Inatt
+        turnstileCount: 4
+        gates: 01000000000000000000000001000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 1
+        agents:
+        - side: 1
+          approach: 0
+          targetMode: 1
+          targetGate: 2
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 1
+          hidePhone: 0
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: OXXO - AS - Att
+        turnstileCount: 4
+        gates: 00000000010000000100000000000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 2
+        agents:
+        - side: 0
+          approach: 0
+          targetMode: 1
+          targetGate: 0
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 0
+          hidePhone: 1
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: OXXO - AS - Inatt
+        turnstileCount: 4
+        gates: 00000000010000000100000000000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 2
+        agents:
+        - side: 0
+          approach: 0
+          targetMode: 1
+          targetGate: 0
+          behavior: 1
+          decoyGate: 1
+          switchAtFraction: 0.5
+          speed: 0
+          gender: 0
+          gait: 1
+          hidePhone: 0
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: OXXO - SA - Att
+        turnstileCount: 4
+        gates: 00000000010000000100000000000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 1
+        agents:
+        - side: 1
+          approach: 0
+          targetMode: 0
+          targetGate: 3
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 0
+          hidePhone: 1
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: OXXO - SA - Inatt
+        turnstileCount: 4
+        gates: 00000000010000000100000000000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 1
+        agents:
+        - side: 1
+          approach: 0
+          targetMode: 1
+          targetGate: 3
+          behavior: 1
+          decoyGate: 2
+          switchAtFraction: 0.5
+          speed: 0
+          gender: 0
+          gait: 1
+          hidePhone: 0
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: XXOX - AS - Att
+        turnstileCount: 4
+        gates: 01000000010000000000000001000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 2
+        agents:
+        - side: 0
+          approach: 0
+          targetMode: 1
+          targetGate: 2
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 0
+          hidePhone: 1
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: XXXO - AS - Att
+        turnstileCount: 4
+        gates: 01000000010000000100000000000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 2
+        agents:
+        - side: 0
+          approach: 0
+          targetMode: 1
+          targetGate: 3
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 0
+          hidePhone: 1
+        deadlineSeconds: 0
+      repeats: 1
+    shuffleWithinBlock: 1
+    genderPolicy: 2
+    useSeedOverride: 0
+    seedOverride: 0
+  - blockName: 'Block 3: OOOO'
+    entries:
+    - scenario:
+        label: OOOO - AS - Att
+        turnstileCount: 4
+        gates: 00000000000000000000000000000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 2
+        agents:
+        - side: 0
+          approach: 0
+          targetMode: 1
+          targetGate: 1
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 0
+          hidePhone: 1
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: OOOO - SA - Att
+        turnstileCount: 4
+        gates: 00000000000000000000000000000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 1
+        agents:
+        - side: 1
+          approach: 0
+          targetMode: 1
+          targetGate: 2
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 0
+          hidePhone: 1
+        deadlineSeconds: 0
+      repeats: 1
+    shuffleWithinBlock: 1
+    genderPolicy: 2
+    useSeedOverride: 0
+    seedOverride: 0
+  blockOrder: 0
+  randomSeed: 12345
+  randomizeOrderEachSession: 1

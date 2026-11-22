@@ -1,0 +1,25 @@
+# TOM_Experiment_Analysis: packages imported by the notebooks
+# Install with:  pip install -r requirements.txt
+
+# kernel / notebook runtime (needed in a fresh venv)
+ipykernel
+ipython
+
+# core analysis + plotting
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+
+# stats / modeling
+statsmodels
+pingouin
+scikit-learn
+
+# Bayesian modeling (bambi pulls in pymc; arviz for diagnostics)
+bambi
+arviz
+
+# reading/writing Excel, if you export tables
+openpyxl
