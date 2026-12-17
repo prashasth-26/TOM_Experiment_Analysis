@@ -29,3 +29,6 @@ __pycache__/
 # !/data/trial_summary/
 # !/data/trial_summary/*.csv
 /figures/
+
+/CLAUDE.local.md
+/claude/
