@@ -2,6 +2,8 @@
 *
 !*/
 !/.gitignore
+!/.gitattributes
+!/code/*.py
 !*.md
 !/requirements.txt
 !*.ipynb
