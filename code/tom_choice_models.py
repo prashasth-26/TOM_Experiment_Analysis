@@ -4,8 +4,9 @@ tom_choice_models.py -- the ladder of turnstile-choice models (Claude, Nov 29 20
 Run:    python code/tom_choice_models.py          (from anywhere inside the project)
 Input:  data/trial_summary/df_analysis_set_D.csv  (the 903-trial analysis set, 11 participants,
         written by Section 0.7 of TOM_data_analysis_modeling.ipynb)
-Output: results/choice_models_by_participant.csv, results/choice_models_summary.csv,
-        results/choice_models_params.csv, and printed tables.
+Output: results/choice_models_{summary,by_participant,params}_<DECISION_TIME>.csv, one set per
+        decision time: before_agent_moves (the default) or after_agent_moves (pass it as the
+        first argument: python code/tom_choice_models.py after_agent_moves); and printed tables.
 
 What the models predict: which of the four turnstiles the participant walks through
 (SubjectTChoice), on every trial.
