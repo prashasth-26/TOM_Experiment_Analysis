@@ -36,3 +36,5 @@ __pycache__/
 /claude/
 # Lab-only (Dec 17, 2026): the lab's original R script stays local, not public
 /code/ToM_Analysis.R
+# Old trial-definition copy (Dec 17, 2026): kept locally; the corrected v3 file is the public one
+/config/ToMSession_4gate_v2_copy.asset

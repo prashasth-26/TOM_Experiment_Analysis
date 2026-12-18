@@ -10,7 +10,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 07e8343d0aff480d863f494e659faed5, type: 3}
-  m_Name: ToMSession_4gate_v2
+  m_Name: ToMSession_4gate_v3_CORRECTED
   m_EditorClassIdentifier: TOM.Experiment::TOM.Experiment.ToMSessionConfig
   experimentName: ToM Subway 4-gate
   description: 'Factorial: 6 O/X conditions x 2 agent sides (L/R) x 2 gender blocks
@@ -20,7 +20,7 @@ MonoBehaviour:
   blocks:
   - blockName: ToM
     description: Auto-derived from the ToMSessionConfig expansion.
-    trialsInBlock: 86
+    trialsInBlock: 88
     agentMeanSpeed: 1
     agentSpeedVariation: 0.2
     restrictToWalkingState: 1
@@ -62,13 +62,13 @@ MonoBehaviour:
           index: 2
         agents:
         - side: 0
-          approach: 1
+          approach: 0
           targetMode: 1
           targetGate: 0
           behavior: 1
           decoyGate: 1
-          switchAtFraction: 0.6
-          speed: 1
+          switchAtFraction: 0.5
+          speed: 0
           gender: 0
           gait: 1
           hidePhone: 0
@@ -84,13 +84,13 @@ MonoBehaviour:
           index: 1
         agents:
         - side: 1
-          approach: 1
+          approach: 0
           targetMode: 1
           targetGate: 1
           behavior: 1
           decoyGate: 2
-          switchAtFraction: 0.6
-          speed: 1
+          switchAtFraction: 0.5
+          speed: 0
           gender: 0
           gait: 1
           hidePhone: 0
@@ -107,8 +107,8 @@ MonoBehaviour:
         agents:
         - side: 0
           approach: 0
-          targetMode: 0
-          targetGate: 0
+          targetMode: 1
+          targetGate: 1
           behavior: 0
           decoyGate: 0
           switchAtFraction: 0
@@ -138,6 +138,50 @@ MonoBehaviour:
           gender: 0
           gait: 0
           hidePhone: 1
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: OOOO - AS - Inatt
+        turnstileCount: 4
+        gates: 00000000000000000000000000000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 2
+        agents:
+        - side: 0
+          approach: 0
+          targetMode: 1
+          targetGate: 1
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 1
+          hidePhone: 0
+        deadlineSeconds: 0
+      repeats: 1
+    - scenario:
+        label: OOOO - SA - Inatt
+        turnstileCount: 4
+        gates: 00000000000000000000000000000000
+        turnstileZ: 5.5
+        participantStart:
+          mode: 0
+          index: 1
+        agents:
+        - side: 1
+          approach: 0
+          targetMode: 1
+          targetGate: 2
+          behavior: 0
+          decoyGate: 0
+          switchAtFraction: 0
+          speed: 0
+          gender: 0
+          gait: 1
+          hidePhone: 0
         deadlineSeconds: 0
       repeats: 1
     shuffleWithinBlock: 1
@@ -316,7 +360,7 @@ MonoBehaviour:
           behavior: 0
           decoyGate: 0
           switchAtFraction: 0
-          speed: 1
+          speed: 0
           gender: 0
           gait: 1
           hidePhone: 0
@@ -376,7 +420,7 @@ MonoBehaviour:
           index: 2
         agents:
         - side: 0
-          approach: 1
+          approach: 0
           targetMode: 1
           targetGate: 2
           behavior: 1
@@ -443,8 +487,8 @@ MonoBehaviour:
         agents:
         - side: 0
           approach: 0
-          targetMode: 0
-          targetGate: 0
+          targetMode: 1
+          targetGate: 1
           behavior: 0
           decoyGate: 0
           switchAtFraction: 0
@@ -905,7 +949,7 @@ MonoBehaviour:
         agents:
         - side: 1
           approach: 0
-          targetMode: 0
+          targetMode: 1
           targetGate: 3
           behavior: 0
           decoyGate: 0
@@ -998,13 +1042,13 @@ MonoBehaviour:
           index: 2
         agents:
         - side: 0
-          approach: 1
+          approach: 0
           targetMode: 1
           targetGate: 0
           behavior: 1
           decoyGate: 1
-          switchAtFraction: 0.6
-          speed: 1
+          switchAtFraction: 0.5
+          speed: 0
           gender: 0
           gait: 1
           hidePhone: 0
@@ -1020,13 +1064,13 @@ MonoBehaviour:
           index: 1
         agents:
         - side: 1
-          approach: 1
+          approach: 0
           targetMode: 1
           targetGate: 1
           behavior: 1
           decoyGate: 2
-          switchAtFraction: 0.6
-          speed: 1
+          switchAtFraction: 0.5
+          speed: 0
           gender: 0
           gait: 1
           hidePhone: 0
@@ -1043,8 +1087,8 @@ MonoBehaviour:
         agents:
         - side: 0
           approach: 0
-          targetMode: 0
-          targetGate: 0
+          targetMode: 1
+          targetGate: 1
           behavior: 0
           decoyGate: 0
           switchAtFraction: 0
@@ -1224,7 +1268,7 @@ MonoBehaviour:
           behavior: 0
           decoyGate: 0
           switchAtFraction: 0
-          speed: 1
+          speed: 0
           gender: 0
           gait: 1
           hidePhone: 0
@@ -1284,10 +1328,10 @@ MonoBehaviour:
           index: 2
         agents:
         - side: 0
-          approach: 1
+          approach: 0
           targetMode: 1
           targetGate: 2
-          behavior: 0
+          behavior: 1
           decoyGate: 1
           switchAtFraction: 0.5
           speed: 0
@@ -1351,8 +1395,8 @@ MonoBehaviour:
         agents:
         - side: 0
           approach: 0
-          targetMode: 0
-          targetGate: 0
+          targetMode: 1
+          targetGate: 1
           behavior: 0
           decoyGate: 0
           switchAtFraction: 0
@@ -1813,7 +1857,7 @@ MonoBehaviour:
         agents:
         - side: 1
           approach: 0
-          targetMode: 0
+          targetMode: 1
           targetGate: 3
           behavior: 0
           decoyGate: 0
