@@ -10,6 +10,10 @@
 !*.R
 !*.Rproj
 !/config/**
+# Public sample (Dec 17, 2026): trimmed, de-dated P10/P11 headset files and example GIFs.
+# sample_output/ (what the generator writes with USE_SAMPLE_DATA = True) stays ignored.
+!/sample_data/*.csv
+!/sample_output_examples/*.gif
 
 # Never tracked
 .venv/
