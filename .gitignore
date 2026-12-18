@@ -34,3 +34,5 @@ __pycache__/
 
 /CLAUDE.local.md
 /claude/
+# Lab-only (Dec 17, 2026): the lab's original R script stays local, not public
+/code/ToM_Analysis.R
