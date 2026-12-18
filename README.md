@@ -127,8 +127,9 @@ MPCA "Teleological" and Mentalistic+ "MPCA".
 | `sample_output_examples/` | four trajectory animations made from the sample data | yes |
 | `data/`, `figures/`, `results/` | participant data, generated figures and result tables | no (local only) |
 
-The modeling notebook's first section after Section 0 is marked **Legacy (not reported)**: early
-exploratory cells kept for the record.
+In the modeling notebook, only Section 0 (which builds the analysis set) and Section N (decision-time
+analysis) are current. Everything between them, Groups 1–5 and Sections A–M, is marked **Legacy (not
+reported)**: earlier exploratory analyses kept for the record.
 
 ---
 
@@ -250,7 +251,8 @@ sample.
 
 ## Credits and license
 
-> **TODO (credits, to confirm with Prof. Feldman):** Prashasth Turaga (analysis); Jacob Feldman (PI);
-> Jakub Suchojad (Unity environment); Karin Stromswold.
+**Credits:** Jakub Suchojad, Karin Stromswold, Jacob Feldman.
 
-> **TODO (license):** not yet chosen. Until a license is added, all rights are reserved.
+**License:** the code is released under the [MIT License](LICENSE.md). The sample data in
+`sample_data/` and the example animations in `sample_output_examples/` are released under
+[CC BY 4.0](sample_data/LICENSE.md).
