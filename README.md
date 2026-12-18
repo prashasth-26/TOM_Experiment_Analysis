@@ -191,7 +191,8 @@ To run it, open `code/TOM_trial_csv_generator.ipynb` and, in cell 1:
 2. Set `participant_num` to **10 or 11** (the only participants in the sample; any other number stops
    with an error).
 3. Set `MAKE_CSV` and/or `MAKE_PLOTS`. For a single-trial animation (`option = 1`), `run_num` is **1 to
-   14**, the attempts in the order they ran. Set `tutorial = True` for the practice session instead.
+   14**, the attempts in the order they ran. Set `tutorial = True` for the practice session instead
+   (plots only: the tutorial has no agent, so set `MAKE_CSV = False`).
 4. Run All.
 
 Outputs go to `sample_output/` (not tracked by git), never to `data/` or `figures/`:

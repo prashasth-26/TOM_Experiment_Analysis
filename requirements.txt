@@ -1,25 +1,23 @@
-# TOM_Experiment_Analysis: packages imported by the notebooks
-# Install with:  pip install -r requirements.txt
+# TOM_Experiment_Analysis: packages imported by the notebooks and scripts
+# Install with:  pip install -r requirements.txt   (tested with Python 3.13.1)
+# Versions are pinned to a fresh install that ran the trial generator on the sample data.
 
-# kernel / notebook runtime (needed in a fresh venv)
-ipykernel
-ipython
+# notebook runtime (needed in a fresh venv)
+jupyterlab==4.7.0
+ipykernel==7.4.0
+ipython==9.19.1
 
 # core analysis + plotting
-numpy
-pandas
-scipy
-matplotlib
-seaborn
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
+matplotlib==3.11.2
+seaborn==0.13.2
 
 # stats / modeling
-statsmodels
-pingouin
-scikit-learn
+statsmodels==0.15.0
+pingouin==0.7.0
 
 # Bayesian modeling (bambi pulls in pymc; arviz for diagnostics)
-bambi
-arviz
-
-# reading/writing Excel, if you export tables
-openpyxl
+bambi==0.22.0
+arviz==1.3.0
